@@ -18,6 +18,7 @@ Open `http://127.0.0.1:8788/`. Use HTTP, not `file://`, so the browser can load 
 - `assets/state.mjs` keeps the draft form, the current result, the locale, the source filter, and review ticks separate. Review ticks are tracked per supported setup and content revision. No unsupported setup inherits a tailored checklist. No details were sent to a server by the form.
 - `assets/content.mjs` and `assets/i18n.mjs` hold paired guidance and source links. `assets/app.mjs` renders the views and stores only enumerated choices and progress on this browser. Opening a sample does not overwrite your unfinished form; **Edit answers** explicitly copies the current checklist setup into the form. Clearing form answers does not delete a saved checklist. The footer reset clears both, after confirmation.
 - Print uses the browser. WhatsApp is an editable message draft that opens only on user action; the site never sends it. The listed SECP office map is an external link, not proof a visit is needed. No live model or tracking script is included. This version uses transparent rules, so don't describe it as a live AI adviser.
+- The site serves its own Arabic-script [Noto Nastaliq Urdu](https://notofonts.github.io/nastaliq/) variable WOFF2 (Google Fonts v23). English text and numerals can fall back to the system face. The [SIL Open Font License](assets/fonts/noto-nastaliq-urdu-OFL.txt) is bundled with the font.
 
 ## Browser smoke check
 
