@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Noto Nastaliq Urdu Web";
-  src: url("./fonts/noto-nastaliq-urdu-arabic-v23.woff2") format("woff2");
+  font-family: "Raasta Urdu Naskh";
+  src: url("./fonts/noto-naskh-arabic-v44.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
@@ -9,7 +9,7 @@
 }
 :root {
   --latin-font: system-ui, -apple-system, "Segoe UI", sans-serif;
-  --urdu-font: "Noto Nastaliq Urdu Web", "Noto Nastaliq Urdu", "Geeza Pro", var(--latin-font);
+  --urdu-font: "Raasta Urdu Naskh", "Noto Naskh Arabic", "Geeza Pro", var(--latin-font);
   --paper: #fbf8f1; --white: #fff; --ink: #172b24; --muted: #40574f; --green: #145844;
   --green-dark: #103f32; --soft: #e5f0e9; --line: #c9d7cf; --control: #6a8577;
   --amber: #704000; --amber-bg: #fff0d6; --focus: #663db5;
@@ -17,7 +17,8 @@
   color-scheme: light; font-family: var(--latin-font);
   background: var(--paper); color: var(--ink); line-height: 1.55;
 }
-html[lang="ur"] { font-family: var(--urdu-font); line-height: 2; }
+html[lang="ur"] { font-family: var(--urdu-font); line-height: 1.7; }
+html[lang="ur"] body { font-size: 1.125rem; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
@@ -30,7 +31,7 @@ button:disabled, [aria-disabled="true"] { opacity: .65; cursor: not-allowed; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 p { margin: 0 0 12px; }
 h1, h2, h3 { margin: 0 0 10px; line-height: 1.18; letter-spacing: -.025em; }
-html[lang="ur"] :is(h1, h2, h3) { line-height: 1.65; letter-spacing: 0; }
+html[lang="ur"] :is(h1, h2, h3) { line-height: 1.35; letter-spacing: 0; }
 h1 { font-size: clamp(2.15rem, 5.5vw, 3.75rem); font-weight: 780; }
 h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); }
 h3 { font-size: 1.22rem; }
@@ -44,7 +45,7 @@ h3 { font-size: 1.22rem; }
 .language { display: flex; padding: 3px; gap: 2px; background: var(--soft); border-radius: 12px; }
 .language button { border: 0; background: transparent; color: var(--green-dark); padding-inline: 8px; min-height: 44px; border-radius: 9px; font-size: .875rem; font-weight: 700; }
 .language button[lang="en"] { font-family: var(--latin-font); line-height: 1.55; }
-.language button[lang="ur"] { font-family: var(--urdu-font); font-size: 1rem; line-height: 1.85; }
+.language button[lang="ur"] { font-family: var(--urdu-font); font-size: 1.125rem; line-height: 1.55; }
 .language button[aria-pressed="true"] { background: var(--green); color: var(--white); }
 .site-nav { display: flex; flex-wrap: wrap; column-gap: 8px; grid-column: 1 / -1; }
 .site-nav a { display: inline-flex; align-items: center; color: var(--muted); font-size: .9rem; min-block-size: 44px; padding-inline: 8px; text-decoration: none; font-weight: 650; border-radius: 8px; }
@@ -97,8 +98,8 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--green); flex: 
 .notice-warn { color: var(--amber); border-inline-start-color: var(--amber); background: var(--amber-bg); }
 .notice h2 { font-size: 1.2rem; }
 .status { width: fit-content; display: inline-block; font-size: .87rem; font-weight: 720; line-height: 1.35; padding: 6px 9px; border-radius: 7px; background: var(--soft); color: var(--green-dark); }
-html[lang="ur"] :is(.brand, .button, .status) { line-height: 1.8; }
-html[lang="ur"] :is(.site-nav a, .status) { font-size: .95rem; }
+html[lang="ur"] :is(.brand, .button, .status) { line-height: 1.5; }
+html[lang="ur"] :is(.site-nav a, .status) { font-size: 1rem; }
 .status.caution, .status.applies, .status.verify { background: var(--amber-bg); color: var(--amber); }
 .source-grid { margin-block-start: 16px; }
 .source-card p, .term dd { color: var(--muted); }
