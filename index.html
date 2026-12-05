@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f1">
+  <meta name="description" content="Build a source-linked checklist for a clothing shop or café in Islamabad, in English or Urdu.">
+  <title>Business Raasta — Plan your first business</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/raasta.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home" data-route="home">
+        <img src="./assets/raasta.svg" width="40" height="40" alt="">
+        <span data-i18n="brand">Business Raasta</span>
+      </a>
+      <nav class="language" aria-label="Language" data-aria="languageLabel" id="language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="ur" lang="ur" aria-pressed="false">اردو</button>
+      </nav>
+      <nav class="site-nav" aria-label="Main navigation" data-aria="navigation">
+        <a href="#home" data-route="home" data-i18n="home">Home</a>
+        <a href="#start" data-route="start" data-i18n="start">Get started</a>
+        <a href="#checklist" data-route="checklist" data-i18n="myChecklist">My checklist</a>
+        <a href="#sources" data-route="sources" data-i18n="sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p id="storage-notice" class="notice notice-warn" hidden data-i18n="storageUnavailable"></p>
+    <section id="home" data-view aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="pilot">Independent student project · Islamabad pilot</p>
+          <h1 id="home-title" tabindex="-1" data-i18n="heroTitle">A clearer start for your business.</h1>
+          <p class="lede" data-i18n="heroLead">Opening a clothing shop or café in Islamabad? See which steps to prepare, which authority to ask, and what you still need to confirm.</p>
+          <div class="actions">
+            <a class="button primary" href="#start" data-route="start" data-i18n="build">Build my checklist</a>
+            <a class="button secondary" href="#examples" data-jump="examples" data-i18n="tryExample">Try an example</a>
+          </div>
+          <p class="fine" data-i18n="heroNote">In English or Urdu. No account or personal documents needed.</p>
+        </div>
+        <div class="hero-visual">
+          <svg class="route-art" viewBox="0 0 430 280" preserveAspectRatio="none" aria-hidden="true"><path d="M-30 216 C70 185 63 88 164 112 S274 225 395 155 457 48 495 36"/><path d="M-45 253 C58 233 83 152 156 156 S268 250 410 191 468 108 493 91"/><circle cx="164" cy="112" r="8"/><circle cx="395" cy="155" r="8"/></svg>
+          <div class="preview-card">
+            <p class="eyebrow" data-i18n="preview">What you'll see</p>
+            <h2 data-i18n="previewTitle">Check the municipal trade licence</h2>
+            <p data-i18n="previewBody">The rules depend on what you sell and whether the premises are within the authority's limits.</p>
+            <span class="status caution" data-i18n="applies">Check if it applies</span>
+            <div class="preview-source" data-i18n="previewSource">Official source: Islamabad DMA</div>
+          </div>
+        </div>
+      </div>
+      <div id="examples" class="home-examples" tabindex="-1">
+        <p class="eyebrow" data-i18n="explore">Explore the pilot</p>
+        <h2 data-i18n="examplesTitle">Start with an example</h2>
+        <div class="grid-two">
+          <article class="example">
+            <div class="example-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 13h22l-2-7H7zm2 0v13h18V13M12 26v-7h8v7"/></svg></div>
+            <h3 data-i18n="clothingExample">Clothing shop</h3>
+            <p data-i18n="clothingLead">See the checklist for an individual opening a shop at commercial premises.</p>
+            <button type="button" class="button secondary" data-sample="clothing" data-i18n="openClothing">Open clothing sample</button>
+          </article>
+          <article class="example">
+            <div class="example-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 13h17v6a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6zm17 1h2a3 3 0 0 1 0 6h-2M5 28h23M12 5v4m5-4v4"/></svg></div>
+            <h3 data-i18n="cafeExample">Small café</h3>
+            <p data-i18n="cafeLead">See what changes when a company plans to open a café, including the separate food-licensing check.</p>
+            <button type="button" class="button secondary" data-sample="cafe" data-i18n="openCafe">Open café sample</button>
+          </article>
+        </div>
+      </div>
+      <aside class="scope-strip">
+        <div><h2 data-i18n="scopeTitle">Where this guide stops</h2><p data-i18n="scopeText">We cover two business types at commercial premises in Islamabad Capital Territory. Your municipality and circumstances still matter. The site does not file an application or issue approval.</p></div>
+        <a href="#sources" data-route="sources" data-i18n="scopeLink">See sources and coverage</a>
+      </aside>
+    </section>
+
+    <section id="start" data-view hidden aria-labelledby="start-title">
+      <div class="page-title"><p class="eyebrow" data-i18n="pilot">Independent student project · Islamabad pilot</p><h1 id="start-title" tabindex="-1" data-i18n="startTitle">Tell us what you’re planning</h1><p class="lede" data-i18n="startLead">Four choices decide which checks appear. You can change them later.</p></div>
+      <div class="form-layout">
+        <form id="builder" class="panel builder" novalidate>
+          <div id="fields"></div>
+          <div class="actions form-actions">
+            <button type="submit" class="button primary" data-i18n="showChecklist">Show my checklist</button>
+            <button type="button" class="button text" id="clear-form" data-i18n="clearAnswers">Clear these answers</button>
+          </div>
+        </form>
+        <aside class="panel aside-panel">
+          <h2 data-i18n="startAsideTitle">What the guide covers</h2>
+          <p data-i18n="scopeText"></p>
+          <p data-i18n="privacyShort">Only your choices and progress are saved in this browser.</p>
+          <a class="inline-link" href="#sources" data-route="sources" data-i18n="scopeLink"></a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="checklist" data-view hidden aria-labelledby="checklist-title">
+      <div class="page-title"><p class="eyebrow" data-i18n="routeEyebrow">Your business roadmap</p><h1 id="checklist-title" tabindex="-1" data-i18n="myChecklist">My checklist</h1></div>
+      <div id="checklist-body"></div>
+    </section>
+
+    <section id="sources" data-view hidden aria-labelledby="sources-title">
+      <div class="page-title"><p class="eyebrow" data-i18n="sourceEyebrow">Trace each step</p><h1 id="sources-title" tabindex="-1" data-i18n="sourceTitle">Sources and coverage</h1><p class="lede" data-i18n="sourceLead">See which authority we consulted and what still needs confirmation. Source pages may be available only in the language supplied by the authority.</p></div>
+      <div class="notice" data-i18n="scopeText"></div>
+      <div class="filter-line"><label for="source-filter" data-i18n="filter">Filter by topic</label><select id="source-filter"></select></div>
+      <div id="source-list" class="source-grid"></div>
+    </section>
+
+    <section id="glossary" data-view hidden aria-labelledby="glossary-title">
+      <div class="page-title"><p class="eyebrow" data-i18n="plainLanguage">In plain language</p><h1 id="glossary-title" tabindex="-1" data-i18n="glossary">Glossary</h1><p class="lede" data-i18n="glossaryLead">Terms you’ll see as you open the official guidance.</p></div>
+      <dl id="terms" class="source-grid terms"></dl>
+    </section>
+    <noscript><p class="notice">The interactive checklist requires JavaScript. / چیک لسٹ کے لیے جاوا اسکرپٹ درکار ہے۔ <a href="https://dma.gov.pk/trade-license/">Islamabad DMA</a> · <a href="https://www.secp.gov.pk/company-formation/registration-of-company/">SECP</a></p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong data-i18n="brand">Business Raasta</strong><p data-i18n="footerNote">Independent MBA classroom prototype. Not a government website or legal or tax advice.</p></div>
+      <div class="footer-links">
+        <a href="#sources" data-route="sources" data-i18n="sources">Sources</a>
+        <a href="#glossary" data-route="glossary" data-i18n="glossary">Glossary</a>
+        <button type="button" class="button text" id="reset-site" data-i18n="reset">Clear saved data</button>
+      </div>
+    </div>
+  </footer>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <div class="dialog-inner">
+      <h2 id="share-title" data-i18n="shareTitle">Preview your WhatsApp message</h2>
+      <p data-i18n="shareNote">Edit before sending. Business Raasta doesn’t send or schedule messages.</p>
+      <label for="share-text" data-i18n="message">Message</label>
+      <textarea id="share-text" rows="8" maxlength="1200"></textarea>
+      <div class="actions">
+        <a class="button primary" id="whatsapp-link" target="_blank" rel="noopener noreferrer" data-i18n="openWhatsApp">Open WhatsApp</a>
+        <button type="button" class="button secondary" id="copy-message" data-i18n="copy">Copy text</button>
+        <button type="button" class="button text" data-close="share-dialog" data-i18n="close">Close</button>
+      </div>
+      <p class="fine" id="share-feedback" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <div class="dialog-inner">
+      <h2 id="reset-title" data-i18n="reset">Clear saved data</h2>
+      <p data-i18n="resetWarning">This clears your answers and checklist progress from this browser. You can’t undo it.</p>
+      <div class="actions"><button type="button" class="button primary" id="confirm-reset" data-i18n="resetConfirm">Clear my data</button><button type="button" class="button secondary" data-close="reset-dialog" data-i18n="cancel" autofocus>Cancel</button></div>
+    </div>
+  </dialog>
+  <span id="announcement" class="sr-only" role="status" aria-live="polite"></span>
+</body>
+</html>
